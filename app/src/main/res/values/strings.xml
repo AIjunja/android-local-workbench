@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Mobile Workbench</string>
+    <string name="phone_purpose">동의한 계산식을 입력할 때만 지정한 계산기의 버튼과 숫자 결과를 읽고 누릅니다. 언제든 중단할 수 있습니다.</string>
+    <style name="Theme.MobileWorkbench" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">#F8FAFE</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
